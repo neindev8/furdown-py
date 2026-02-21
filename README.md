@@ -1,6 +1,9 @@
 # furdown-py
 
+
 A Python rewrite of [furdown](https://github.com/crouvpony47/furdown) - mass downloader for FurAffinity.
+
+<img width="1024" height="1024" alt="icon" src="https://github.com/user-attachments/assets/d2b9fc17-a580-4388-8df6-e39779216036" />
 
 ## Features
 
